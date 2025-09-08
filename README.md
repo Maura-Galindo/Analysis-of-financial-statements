@@ -2,7 +2,7 @@
 📊 Análisis Financiero y Operativo de los años 2022–2024
 
 ---
-https://github.com/Maura-Galindo/Analysis-of-financial-statements/blob/main/IMG_1.png
+[image alt](https://github.com/Maura-Galindo/Analysis-of-financial-statements/blob/main/IMG_1.png)
 
 🔹 Visión General del Proyecto
 Este proyecto analiza la performance financiera y operativa de la empresa entre 2022 y 2024, con foco en ingresos, gastos y rentabilidad. Se evaluaron tendencias, comparaciones con presupuesto y desglose por cuentas clave.
