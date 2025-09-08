@@ -1,5 +1,7 @@
 
 📊 Análisis Financiero y Operativo de los años 2022–2024
+
+---
 🔹 Visión General del Proyecto
 Este proyecto analiza la performance financiera y operativa de la empresa entre 2022 y 2024, con foco en ingresos, gastos y rentabilidad. Se evaluaron tendencias, comparaciones con presupuesto y desglose por cuentas clave.
 ---
