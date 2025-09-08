@@ -7,12 +7,15 @@
 Este proyecto analiza la performance financiera y operativa de la empresa entre 2022 y 2024, con foco en **ingresos, gastos y rentabilidad**.  
 Se evaluaron tendencias, comparaciones con presupuesto y desglose por cuentas clave.
 
+<div align="center">
+
 | Indicador       | Real     | Presupuesto | Variación (%) |
 |-----------------|----------|-------------|---------------|
 | Ingresos Totales| $17,96 M | $16,97 M    | +5,79%        |
 | Gastos Totales  | $19,41 M | $19,95 M    | -2,72%        |
 | Rentabilidad    | -$1,45 M | -$2,97 M    | +51%          |
 
+</div>
 
 ![Dashboard General](https://raw.githubusercontent.com/Maura-Galindo/Analysis-of-financial-statements/main/IMG_1.png)
 
@@ -25,12 +28,20 @@ Se evaluaron tendencias, comparaciones con presupuesto y desglose por cuentas cl
 Los ingresos muestran **crecimiento constante** entre 2022 y 2024.  
 La mayoría de los meses superan o están muy cerca del presupuesto.
 
+<div style="display: flex; justify-content: space-around; gap: 30px;">
+
+<div>
+
 ### 📌 Desglose por cuenta
 | Cuenta           | Monto      |
 |------------------|------------|
 | SaaS Revenue     | $14,29 M   |
 | Product Revenue  | $3,61 M    |
 | Interest Income  | $58,87 K   |
+
+</div>
+
+<div>
 
 ### 📌 Top 5 clientes por ingresos
 | Cliente        | % de Ingresos |
@@ -40,6 +51,11 @@ La mayoría de los meses superan o están muy cerca del presupuesto.
 | DataFlow Ltd   | 13,21%        |
 | InnovateX Corp | 7,46%         |
 | Various SMB    | 36,20%        |
+
+</div>
+
+</div>
+
 
 ### 📌 Clientes con menores ingresos
 - Digital Dynamics: $590,8 K  
