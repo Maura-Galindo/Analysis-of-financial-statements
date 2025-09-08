@@ -22,13 +22,13 @@ Se evaluaron tendencias, comparaciones con presupuesto y desglose por cuentas cl
 ---
 
 ## 🔹 Análisis de Ingresos
-
-![Ingresos](https://raw.githubusercontent.com/Maura-Galindo/Analysis-of-financial-statements/main/IMG_2.png)
-
 Los ingresos muestran **crecimiento constante** entre 2022 y 2024.  
 La mayoría de los meses superan o están muy cerca del presupuesto.
 
-<div style="display: flex; justify-content: space-around; gap: 30px;">
+![Ingresos](https://raw.githubusercontent.com/Maura-Galindo/Analysis-of-financial-statements/main/IMG_2.png)
+
+
+<div style="display: flex; justify-content: space-around; gap: 40px;">
 
 <div>
 
@@ -56,6 +56,7 @@ La mayoría de los meses superan o están muy cerca del presupuesto.
 
 </div>
 
+---
 
 ### 📌 Clientes con menores ingresos
 - Digital Dynamics: $590,8 K  
@@ -64,9 +65,6 @@ La mayoría de los meses superan o están muy cerca del presupuesto.
 - SynergySoft Inc: $174 K  
 - Bank: $58,87 K  
 
-Los ingresos crecen de manera estable, pero existe concentración de riesgo en pocos clientes grandes.
-
----
 
 ## 🔹 Análisis de Gastos
 
