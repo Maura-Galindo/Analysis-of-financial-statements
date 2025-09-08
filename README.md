@@ -13,8 +13,6 @@ Se evaluaron tendencias, comparaciones con presupuesto y desglose por cuentas cl
 | Gastos Totales  | $19,41 M | $19,95 M    | -2,72%        |
 | Rentabilidad    | -$1,45 M | -$2,97 M    | +51%          |
 
-✅ *Conclusión inicial:*
-Aunque la empresa tiene pérdidas, estas son menores a las proyectadas gracias al control parcial de gastos y al crecimiento de los ingresos.
 
 ![Dashboard General](https://raw.githubusercontent.com/Maura-Galindo/Analysis-of-financial-statements/main/IMG_1.png)
 
@@ -109,7 +107,7 @@ Se observa **crecimiento sostenido** en ingresos y gastos hacia finales de cada 
 - COGS: **19,82%**  
 - Otros: **1,88%**  
 
-La empresa mantiene **pérdidas recurrentes**, pero la rentabilidad está **mejor que lo presupuestado**.  
-La dependencia de ingresos recurrentes y la concentración de gastos en personal son **aspectos críticos a monitorizar**.
+-La empresa mantiene **pérdidas recurrentes**, pero la rentabilidad está **mejor que lo presupuestado**.  
+-La dependencia de ingresos recurrentes y la concentración de gastos en personal son **aspectos críticos a monitorizar**.
 
 
