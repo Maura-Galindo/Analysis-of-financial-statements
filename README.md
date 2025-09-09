@@ -19,7 +19,6 @@ Se evaluaron tendencias, comparaciones con presupuesto y desglose por cuentas cl
 
 ![Dashboard General](https://raw.githubusercontent.com/Maura-Galindo/Analysis-of-financial-statements/main/IMG_1.png)
 
----
 
 ## 🔹 Análisis de Ingresos
 Los ingresos muestran **crecimiento constante** entre 2022 y 2024.  
