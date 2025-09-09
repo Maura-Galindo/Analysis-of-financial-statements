@@ -121,7 +121,4 @@ Se observa **crecimiento sostenido** en ingresos y gastos hacia finales de cada 
 - COGS: **19,82%**  
 - Otros: **1,88%**  
 
--La empresa mantiene **pérdidas recurrentes**, pero la rentabilidad está **mejor que lo presupuestado**.  
--La dependencia de ingresos recurrentes y la concentración de gastos en personal son **aspectos críticos a monitorizar**.
-
 
