@@ -75,7 +75,7 @@ Algunos meses superan lo presupuestado, aunque generalmente se mantiene cerca de
 ### 📌 Top 5 cuentas de gasto
 | Cuenta               | Monto   |
 |----------------------|---------|
-| Salarios y Sueldos   | $8,59 M |
+| Salarios             | $8,59 M |
 | Costos de Producto   | $2,20 M |
 | Seguro de Salud      | $1,63 M |
 | Dominios & Hosting   | $1,27 M |
